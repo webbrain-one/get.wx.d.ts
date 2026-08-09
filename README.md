@@ -1,10 +1,12 @@
+
+
 # get.wx.d.ts
 for wx mini game
 
 ## getWx.d.ts.py 
-  1. download apis' html file and save them on your disk
-  2. analyse the file to create a api content
-  3. write the apis to a wx.d.ts file
+  1. Downloads API HTML files and saves them to the `page/` directory
+  2. Analyzes the files to extract API definitions
+  3. Generates the `wx.d.ts` type definition file
 
 ## wxProcess.py
   a tool to analyse html file 
